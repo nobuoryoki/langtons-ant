@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Langton's Ant</title>
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.11.3/lib/p5.min.js"></script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Langton's Ant</h1>
+    <p class="rule">白マス → 右に90°回転 ・ 黒マス → 左に90°回転 ・ マスの色を反転して1歩前進</p>
+  </header>
+
+  <div class="controls">
+    <button id="playBtn" class="primary">▶ 再生</button>
+    <button id="stepBtn">1ステップ</button>
+    <button id="resetBtn">リセット</button>
+    <label class="speed">
+      スピード
+      <input id="speed" type="range" min="1" max="1000" step="1" value="100" />
+      <span id="speedLabel"></span>
+    </label>
+    <span class="stat">ステップ数: <strong id="stepCount">0</strong></span>
+  </div>
+
+  <main id="canvas-holder"></main>
+  <p id="status" class="status"></p>
+  <p class="hint">キャンバスをクリックするとマスの色を反転できます（停止中のみ）</p>
+
+  <script src="sketch.js"></script>
+</body>
+</html>
